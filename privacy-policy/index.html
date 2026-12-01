@@ -39,13 +39,14 @@
   .back { display: inline-block; margin-bottom: 24px; color: var(--muted); text-decoration: none; font-size: 14px; }
   .back:hover { color: var(--primary); }
   footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+  footer a { color: var(--muted); }
 </style>
 </head>
 <body>
 <main>
   <a class="back" href="/">← Back to OpenBSP</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: April 15, 2026</p>
+  <p class="updated">Last updated: December 1, 2026</p>
 
   <p>This policy describes how the hosted version of OpenBSP at <a href="https://web.openbsp.dev">web.openbsp.dev</a> handles your data. If you self-host OpenBSP, this policy does not apply — you control your own deployment.</p>
 
@@ -54,6 +55,7 @@
     <li><strong>Account information</strong> — When you sign in with Google, we receive your email address, name, and profile picture.</li>
     <li><strong>Organization data</strong> — Any organizations, contacts, agents, templates, API keys, and webhooks you create.</li>
     <li><strong>WhatsApp messages</strong> — Messages sent and received through WhatsApp accounts you connect, including text, media, and metadata (sender, timestamp, delivery status).</li>
+    <li><strong>Billing information</strong> — If you subscribe to a paid plan, Paddle collects your payment details. We receive your name, email, country, plan and payment status, but never your full card details.</li>
     <li><strong>Usage data</strong> — Logs of API calls, Edge Function invocations, and billing events for operating the service.</li>
   </ul>
 
@@ -71,6 +73,7 @@
     <li><strong>Supabase</strong> — hosts the database, authentication, and Edge Functions.</li>
     <li><strong>Meta (WhatsApp)</strong> — delivers messages to and from your WhatsApp accounts.</li>
     <li><strong>Google</strong> — provides sign-in and, optionally, Gemini-based media preprocessing for accounts that enable it.</li>
+    <li><strong>Paddle</strong> — processes payments for paid plans as our Merchant of Record, under <a href="https://www.paddle.com/legal/privacy">its own privacy policy</a>.</li>
     <li><strong>LLM providers</strong> (OpenAI, Anthropic, Google, Groq, etc.) — only when you configure an AI agent to use them. Messages sent to those providers are subject to their own privacy terms.</li>
   </ul>
 
@@ -88,13 +91,19 @@
   <p>Data is retained for as long as your account is active. Deleted data is removed from active databases immediately; backups may retain data for up to 30 days.</p>
 
   <h2>Contact</h2>
-  <p>For privacy questions, contact us through the <a href="https://chat.whatsapp.com/Ch6AwZizSDt5quzHodcYh5">WhatsApp Community</a> or by opening an issue on <a href="https://github.com/matiasbattocchia/open-bsp-api/issues">GitHub</a>.</p>
+  <p>The Service is operated by Diego Parma. For privacy questions, write to <a href="mailto:support@openbsp.dev">support@openbsp.dev</a>, or reach us through the <a href="https://chat.whatsapp.com/Ch6AwZizSDt5quzHodcYh5">WhatsApp Community</a> or by opening an issue on <a href="https://github.com/matiasbattocchia/open-bsp-api/issues">GitHub</a>.</p>
 
   <h2>Changes</h2>
   <p>We may update this policy. Material changes will be announced in the community channel.</p>
 
   <footer>
     <a href="/">OpenBSP</a>
+    &nbsp;·&nbsp;
+    <a href="/pricing">Pricing</a>
+    &nbsp;·&nbsp;
+    <a href="/terms">Terms of Service</a>
+    &nbsp;·&nbsp;
+    <a href="/refund-policy">Refund Policy</a>
   </footer>
 </main>
 </body>
